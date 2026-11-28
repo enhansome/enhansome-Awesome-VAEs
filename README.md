@@ -1385,7 +1385,7 @@ A semi-supervised Deep generative model for human body analysis.	de Bem, Ghosh, 
 
 Multi-object representation learning with iterative variational inference.	Greff, Kaufman, Kabra, Watters, Burgess, Zoran, Matthey, Botvinick, Lerchner	<https://arxiv.org/pdf/1903.00450.pdf>	<https://github.com/MichaelKevinKelly/IODINE> ⭐ 10 | 🐛 1 | 🌐 Python | 📅 2019-06-07
 
-Generating diverse high-fidelity images with VQ-VAE-2.	Razavi, van den Oord, Vinyals	<https://arxiv.org/pdf/1906.00446.pdf>	<https://github.com/deepmind/sonnet/blob/master/sonnet/examples/vqvae_example.ipynb> ⭐ 9,978 | 🐛 45 | 🌐 Python | 📅 2026-11-03 <https://github.com/rosinality/vq-vae-2-pytorch> ⭐ 1,808 | 🐛 48 | 🌐 Python | 📅 2023-02-15
+Generating diverse high-fidelity images with VQ-VAE-2.	Razavi, van den Oord, Vinyals	<https://arxiv.org/pdf/1906.00446.pdf>	<https://github.com/deepmind/sonnet/blob/master/sonnet/examples/vqvae_example.ipynb> ⭐ 9,979 | 🐛 45 | 🌐 Python | 📅 2026-11-03 <https://github.com/rosinality/vq-vae-2-pytorch> ⭐ 1,808 | 🐛 48 | 🌐 Python | 📅 2023-02-15
 
 MONet: unsupervised scene decomposition and representation.	Burgess, Matthey, Watters, Kabra, Higgins, Botvinick, Lerchner	<https://arxiv.org/pdf/1901.11390.pdf>
 
@@ -1567,7 +1567,7 @@ Isolating sources of disentanglement in VAEs.	Chen, Li, Grosse, Duvenaud	<https:
 
 VAE with a VampPrior.	Tomczak, Welling	<https://arxiv.org/pdf/1705.07120.pdf>
 
-A Framework for the quantitative evaluation of disentangled representations.	Eastwood, Williams	<https://openreview.net/pdf?id=By-7dz-AZ>	<https://github.com/cianeastwood/qedr> ⭐ 62 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2018-03-18
+A Framework for the quantitative evaluation of disentangled representations.	Eastwood, Williams	<https://openreview.net/pdf?id=By-7dz-AZ>	<https://github.com/cianeastwood/qedr> ⭐ 61 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2018-03-18
 
 Recent advances in autoencoder based representation learning.	Tschannen, Bachem, Lucic	<https://arxiv.org/pdf/1812.05069.pdf>
 
@@ -1641,7 +1641,7 @@ Iterative Amortized inference.	Marino, Yue, Mandt	<https://arxiv.org/pdf/1807.09
 
 On unifying Deep Generative Models.	Hu, Yang, Salakhutdinov, Xing	<https://arxiv.org/pdf/1706.00550.pdf>
 
-Diverse Image-to-image translation via disentangled representations.	Lee, Tseng, Huang, Singh, Yang	<https://arxiv.org/pdf/1808.00948.pdf>	<https://github.com/HsinYingLee/DRIT> ⭐ 858 | 🐛 30 | 🌐 Python | 📅 2020-08-05
+Diverse Image-to-image translation via disentangled representations.	Lee, Tseng, Huang, Singh, Yang	<https://arxiv.org/pdf/1808.00948.pdf>	<https://github.com/HsinYingLee/DRIT> ⭐ 857 | 🐛 30 | 🌐 Python | 📅 2020-08-05
 
 PIONEER networks: progressively growing generative autoencoder.	Heljakka, Solin, Kannala	<https://arxiv.org/pdf/1807.03026.pdf>	<https://github.com/AaltoVision/pioneer> ⭐ 23 | 🐛 0 | 🌐 Python | 📅 2019-05-29
 
@@ -1930,4 +1930,4 @@ The information bottleneck method.	Tishby, Pereira, Bialek	<https://arxiv.org/pd
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._

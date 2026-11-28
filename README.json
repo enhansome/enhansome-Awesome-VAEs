@@ -556,7 +556,7 @@
             "open_issues": 45,
             "owner": "google-deepmind",
             "repo": "sonnet",
-            "stars": 9978,
+            "stars": 9979,
             "topics": [
               "artificial-intelligence",
               "deep-learning",
@@ -1057,7 +1057,7 @@
             "open_issues": 0,
             "owner": "cianeastwood",
             "repo": "qedr",
-            "stars": 62,
+            "stars": 61,
             "topics": []
           },
           "first_seen": "2026-08-28T19:24:01.554Z"
@@ -1618,7 +1618,7 @@
             "open_issues": 30,
             "owner": "HsinYingLee",
             "repo": "DRIT",
-            "stars": 858,
+            "stars": 857,
             "topics": []
           },
           "first_seen": "2026-08-28T19:24:01.554Z"
@@ -3047,7 +3047,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T17:24:47.144Z",
+    "last_updated": "2026-11-28T16:07:11.709Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome work on VAEs, disentanglement, representation learning, and generative models.",
