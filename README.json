@@ -169,7 +169,7 @@
             "language": "Jupyter Notebook",
             "license": "MIT",
             "last_commit": "2019-02-12T00:30:45Z",
-            "open_issues": 1,
+            "open_issues": 2,
             "owner": "abidlabs",
             "repo": "contrastive_vae",
             "stars": 72,
@@ -3047,7 +3047,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T16:07:11.709Z",
+    "last_updated": "2026-11-29T16:10:28.034Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome work on VAEs, disentanglement, representation learning, and generative models.",
